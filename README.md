@@ -17,9 +17,13 @@ Zero dependencies. Pure HTML/CSS/JS. Touch-friendly. Mobile-first. Works in any 
 
 Each game uses real airplane images, Web Audio API sound effects, and confetti celebrations.
 
+## Domain note
+
+The **airplanes.games** domain is parked and not being renewed. The games live at [mama.dev/airplane-games](https://mama.dev/airplane-games/).
+
 ## Play
 
-[airplanes.games](https://airplanes.games)
+[mama.dev/airplane-games](https://mama.dev/airplane-games/)
 
 ## Author
 
